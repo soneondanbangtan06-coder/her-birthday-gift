@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 18 – A Page To Make You Smile</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page18">
+
+<div class="container">
+
+<span class="sticker">Page 18</span>
+<div class="float-container"></div>
+
+<h1>A Page To Make You Smile</h1>
+
+<p>
+• You’re cute.  
+• You’re adorable.  
+• Your smile could fix a whole day.  
+• You have the kindest heart.  
+• You’re someone anyone would be lucky to have.  
+• You deserve the softest love.  
+• And yes… you make me melt.  
+</p>
+
+<div class="nav">
+<a class="button" href="page17.html">← Back</a>
+<a class="button" href="page19.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+const container=document.querySelector('.float-container');
+const symbols=['❤️','🌸','💖','🌺','💐'];
+for(let i=0;i<15;i++){
+  const e=document.createElement('div');
+  e.classList.add('symbol');
+  e.style.left=Math.random()*90+'vw';
+  e.style.animationDuration=(6+Math.random()*5)+'s';
+  e.style.fontSize=(20+Math.random()*14)+'px';
+  e.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  container.appendChild(e);
+}
+</script>
+
+</body>
+</html>
+

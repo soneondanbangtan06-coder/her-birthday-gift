@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 1 – Poem</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page1">
+
+<div class="container">
+
+<span class="sticker">Page 1</span>
+<div class="float-container"></div>
+
+<h1>If My Heart Could Speak…</h1>
+
+<p>
+You came into my life  
+the way flowers bloom in soft morning light —  
+quietly, gently,  
+with a beauty I didn’t see coming.
+
+I didn’t know that a person  
+could feel like sunlight after rain,  
+or like the calm in the middle of a noisy world.
+
+But then there was you —  
+soft hands, warm laughter,  
+and a heart I somehow recognised  
+long before I understood mine.
+
+You are comfort hidden in chaos,  
+a quiet miracle wrapped inside everyday moments.
+
+And in a world full of noise,  
+your presence feels like a poem  
+I never want to stop reading.
+</p>
+
+<div class="nav">
+<span></span>
+<a class="button" href="page2.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+  const container = document.querySelector('.float-container');
+  const symbols = ['✨'];
+
+  for (let i = 0; i < 15; i++) {
+    const elem = document.createElement('div');
+    elem.classList.add('symbol');
+    elem.style.left = Math.random() * 90 + 'vw';
+    elem.style.animationDuration = (6 + Math.random() * 5) + 's';
+    elem.style.fontSize = (20 + Math.random() * 14) + 'px';
+    elem.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+    container.appendChild(elem);
+  }
+</script>
+
+</body>
+</html>
+

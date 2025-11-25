@@ -1,0 +1,212 @@
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;500&display=swap');
+
+:root {
+  --accent: #d12b6a;
+  --text: #3a2b3a;
+}
+
+/* Base layout */
+body {
+  margin: 0;
+  padding: 40px 20px;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  background: var(--bg);
+  min-height: 100vh;
+  color: var(--text);
+}
+
+/* Paper container */
+.container {
+  width: min(820px, 95%);
+  background: rgba(255, 255, 255, 0.9);
+  padding: 36px;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Page sticker */
+.sticker {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: white;
+  padding: 8px 14px;
+  font-weight: 600;
+  color: var(--accent);
+  border-radius: 12px;
+  box-shadow: 0 5px 12px rgba(0,0,0,0.1);
+}
+
+/* Headers */
+h1 {
+  font-family: 'Dancing Script', cursive;
+  font-size: 2.6rem;
+  color: var(--accent);
+  margin-bottom: 12px;
+}
+
+/* Text */
+p {
+  line-height: 1.8;
+  white-space: pre-line;
+  font-size: 1.08rem;
+}
+
+/* Navigation */
+.nav {
+  margin-top: 35px;
+  display: flex;
+  justify-content: space-between;
+}
+
+a.button {
+  padding: 10px 18px;
+  border-radius: 30px;
+  background: white;
+  border: 2px solid var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--accent);
+  transition: 0.2s;
+}
+
+a.button {
+  padding: 10px 18px;
+  border-radius: 30px;
+  background: white;
+  border: 2px solid var(--accent);
+  text-decoration: none;
+  font-weight: 600;
+  color: var(--accent);
+  transition: 0.3s ease;
+  box-shadow: 0 0 12px rgba(209,43,106,0.25);
+}
+
+a.button:hover {
+  transform: translateY(-4px) scale(1.03);
+  box-shadow: 0 0 22px rgba(209,43,106,0.45);
+}
+
+
+/* Floating elements */
+.float-container {
+  pointer-events: none;
+}
+
+.symbol {
+  position: absolute;
+  font-size: 24px;
+  opacity: 0.9;
+  animation: floatUp linear infinite;
+}
+
+@keyframes floatUp {
+  from { 
+    transform: translateY(100vh) rotate(0deg); 
+    opacity: 0; 
+  }
+  10% { opacity: 1; }
+  to { 
+    transform: translateY(-20vh) rotate(360deg); 
+    opacity: 0; 
+  }
+}
+
+/* ---- Gradient Themes per Page ---- */
+
+.page1 { --bg: linear-gradient(135deg,#ff4a4a,#ff6b6b); }
+.page2 { --bg: linear-gradient(135deg,#ff8a2d,#ffb357); }
+.page3 { --bg: linear-gradient(135deg,#ffbf3f,#ffd976); }
+.page4 { --bg: linear-gradient(135deg,#ffee58,#fff8a6); }
+.page5 { --bg: linear-gradient(135deg,#7ed957,#a5f28b); }
+.page6 { --bg: linear-gradient(135deg,#21d4ac,#6af7d4); }
+.page7 { --bg: linear-gradient(135deg,#3d7bff,#78a4ff); }
+.page8 { --bg: linear-gradient(135deg,#6e5cff,#9a84ff); }
+.page9 { --bg: linear-gradient(135deg,#a35bff,#c88fff); }
+.page10 { --bg: linear-gradient(135deg,#ff4fa8,#ff7dc2); }
+
+.page11 { --bg: linear-gradient(135deg,#ff7474,#ff9a9a); }
+.page12 { --bg: linear-gradient(135deg,#ff9b6a,#ffc1a1); }
+.page13 { --bg: linear-gradient(135deg,#ffb76b,#ffd29a); }
+.page14 { --bg: linear-gradient(135deg,#ffd645,#ffe891); }
+.page15 { --bg: linear-gradient(135deg,#b4ff50,#d6ff9a); }
+.page16 { --bg: linear-gradient(135deg,#6ff7c4,#a7ffe6); }
+.page17 { --bg: linear-gradient(135deg,#6db9ff,#a4d4ff); }
+.page18 { --bg: linear-gradient(135deg,#574bff,#8e85ff); }
+.page19 { --bg: linear-gradient(135deg,#c69aff,#e0c9ff); }
+.page20 { --bg: linear-gradient(135deg,#ff4fcb,#ff87dd); }
+/* Cover page gradient */
+.page0 { 
+  --bg: linear-gradient(135deg,#ffc1e9,#ffd7f2);
+}
+
+/* Cover container */
+.cover {
+  text-align: center;
+  padding-top: 80px;
+  animation: fade 1.4s ease-out forwards;
+}
+
+/* Fade-in animation */
+.fade-in {
+  opacity: 0;
+  animation: fadeIn 1.6s forwards;
+}
+
+.fade-in.delay {
+  animation-delay: 0.6s;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Glow button */
+.big-open-btn.glow {
+  animation: softGlow 2.5s infinite alternate;
+}
+
+@keyframes softGlow {
+  from { box-shadow: 0 0 12px rgba(209,43,106,0.25); }
+  to { box-shadow: 0 0 22px rgba(209,43,106,0.45); }
+}
+
+
+
+#cursor {
+  display: inline-block;
+  font-weight: bold;
+  color: var(--text);
+  font-size: 1.2rem;
+  margin-left: 4px;
+  animation: blink 0.7s infinite;
+}
+
+@keyframes blink {
+  0% { opacity: 1; }
+  50% { opacity: 0; }
+  100% { opacity: 1; }
+}
+#typewriter {
+  font-size: 1.2rem;
+  line-height: 1.6;
+  white-space: pre-line;
+}
+
+
+#typing-wrapper {
+  margin-top: 20px;
+  font-size: 1.2rem;
+  white-space: pre-line;
+  display: inline-block;
+  color: var(--text);
+  position: relative;
+}
+
+

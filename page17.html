@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 17 – My Wish For You</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page17">
+
+<div class="container">
+
+<span class="sticker">Page 17</span>
+<div class="float-container"></div>
+
+<h1>My Wish For You</h1>
+
+<p>
+I wish you peace — the kind that stays.  
+I wish you happiness — the kind that feels warm.  
+I wish you days where your heart feels light.  
+I wish you softness — the kind you give so easily to others.  
+
+I wish you clarity on the confusing days,  
+strength on the hard days,  
+and comfort on the days where everything feels too heavy.  
+
+I wish you a life filled with love,  
+gentleness,  
+and moments that make your heart bloom.  
+</p>
+
+<div class="nav">
+<a class="button" href="page16.html">← Back</a>
+<a class="button" href="page18.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+const container=document.querySelector('.float-container');
+const symbols=['❤️','🌸','💖','🌺','💐'];
+for(let i=0;i<15;i++){
+  const e=document.createElement('div');
+  e.classList.add('symbol');
+  e.style.left=Math.random()*90+'vw';
+  e.style.animationDuration=(6+Math.random()*5)+'s';
+  e.style.fontSize=(20+Math.random()*14)+'px';
+  e.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  container.appendChild(e);
+}
+</script>
+
+</body>
+</html>
+

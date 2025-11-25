@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 2 – Confession</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page2">
+
+<div class="container">
+
+<span class="sticker">Page 2</span>
+<div class="float-container"></div>
+
+<h1>What My Heart Holds For You</h1>
+
+<p>
+If I could open my chest and show you my heart,  
+you’d see how much of it is shaped by you.
+
+You are in the softness of my thoughts,  
+in the quiet corners of my mind,  
+in the dreams I don’t say out loud.
+
+Loving you feels natural,  
+gentle,  
+like something my soul already knew  
+long before I could explain it.
+
+Every part of me feels warmer  
+because you exist.
+</p>
+
+<div class="nav">
+<a class="button" href="page1.html">← Back</a>
+<a class="button" href="page3.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+  const container = document.querySelector('.float-container');
+  const symbols = ['❤️', '🌸', '💖', '🌺', '💐'];
+
+  for (let i = 0; i < 15; i++) {
+    const elem = document.createElement('div');
+    elem.classList.add('symbol');
+    elem.style.left = Math.random() * 90 + 'vw';
+    elem.style.animationDuration = (6 + Math.random() * 5) + 's';
+    elem.style.fontSize = (20 + Math.random() * 14) + 'px';
+    elem.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+    container.appendChild(elem);
+  }
+</script>
+
+</body>
+</html>
+

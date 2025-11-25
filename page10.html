@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 10 – What You Mean To Me</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page10">
+
+<div class="container">
+
+<span class="sticker">Page 10</span>
+<div class="float-container"></div>
+
+<h1>What You Mean To Me</h1>
+
+<p>
+You mean comfort.  
+You mean safety.  
+You mean softness in a world too loud.  
+You mean laughter on days I forget to smile.  
+You mean calm in the middle of chaos.  
+You mean love — real, gentle, slow love.  
+You mean everything I never knew I needed.  
+</p>
+
+<div class="nav">
+<a class="button" href="page9.html">← Back</a>
+<a class="button" href="page11.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+const container = document.querySelector('.float-container');
+const symbols = ['❤️', '🌸', '💖', '🌺', '💐'];
+for (let i = 0; i < 15; i++) {
+  const elem = document.createElement('div');
+  elem.classList.add('symbol');
+  elem.style.left = Math.random() * 90 + 'vw';
+  elem.style.animationDuration = (6 + Math.random() * 5) + 's';
+  elem.style.fontSize = (20 + Math.random() * 14) + 'px';
+  elem.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+  container.appendChild(elem);
+}
+</script>
+
+</body>
+</html>
+

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 4 – Promise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page4">
+
+<div class="container">
+
+<span class="sticker">Page 4</span>
+<div class="float-container"></div>
+
+<h1>The Future I Want With You</h1>
+
+<p>
+One day, this will be us —  
+walking through life side by side,  
+sharing quiet moments,  
+soft sunsets,  
+and a world built with comfort and patience.
+
+I can’t promise perfection,  
+but I can promise effort.  
+I can promise honesty.  
+I can promise that even in hard days,  
+my hand will still look for yours.
+
+I want a simple life with you —  
+warm dinners,  
+long conversations,  
+slow mornings,  
+shared dreams.
+
+I want to grow with you,  
+in every small and big way.
+
+The future feels softer  
+when it has you in it.
+</p>
+
+<div class="nav">
+<a class="button" href="page3.html">← Back</a>
+<a class="button" href="page5.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+  const container = document.querySelector('.float-container');
+  const symbols = ['❤️', '🌸', '💖', '🌺', '💐'];
+
+  for (let i = 0; i < 15; i++) {
+    const elem = document.createElement('div');
+    elem.classList.add('symbol');
+    elem.style.left = Math.random() * 90 + 'vw';
+    elem.style.animationDuration = (6 + Math.random() * 5) + 's';
+    elem.style.fontSize = (20 + Math.random() * 14) + 'px';
+    elem.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+    container.appendChild(elem);
+  }
+</script>
+
+</body>
+</html>
+

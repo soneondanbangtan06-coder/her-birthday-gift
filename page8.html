@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 8 – Favorite Memories</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page8">
+
+<div class="container">
+
+<span class="sticker">Page 8</span>
+<div class="float-container"></div>
+
+<h1>My Favorite Memories With You</h1>
+
+<p>
+• That one long call where we forgot about time.  
+• The way you laughed so hard that day.  
+• Random moments that somehow became special.  
+• Days where silence felt comfortable.  
+• Little inside jokes only we understand.  
+• Moments where I realised —  
+  “I'm really falling for her.”  
+</p>
+
+<div class="nav">
+<a class="button" href="page7.html">← Back</a>
+<a class="button" href="page9.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+const container = document.querySelector('.float-container');
+const symbols = ['❤️', '🌸', '💖', '🌺', '💐'];
+for (let i = 0; i < 15; i++) {
+  const elem = document.createElement('div');
+  elem.classList.add('symbol');
+  elem.style.left = Math.random() * 90 + 'vw';
+  elem.style.animationDuration = (6 + Math.random() * 5) + 's';
+  elem.style.fontSize = (20 + Math.random() * 14) + 'px';
+  elem.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+  container.appendChild(elem);
+}
+</script>
+
+</body>
+</html>
+

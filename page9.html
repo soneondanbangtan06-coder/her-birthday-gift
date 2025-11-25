@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 9 – You Make Me Feel</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page9">
+
+<div class="container">
+
+<span class="sticker">Page 9</span>
+<div class="float-container"></div>
+
+<h1>You Make Me Feel…</h1>
+
+<p>
+You make me feel safe.  
+You make me feel chosen.  
+You make me feel understood.  
+You make me feel wanted.  
+You make me feel calm.  
+You make me feel alive.  
+You make love feel less scary  
+and a lot more beautiful.  
+You make me feel like home has a heartbeat —  
+and it's yours.  
+</p>
+
+<div class="nav">
+<a class="button" href="page8.html">← Back</a>
+<a class="button" href="page10.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+const container = document.querySelector('.float-container');
+const symbols = ['❤️', '🌸', '💖', '🌺', '💐'];
+for (let i = 0; i < 15; i++) {
+  const elem = document.createElement('div');
+  elem.classList.add('symbol');
+  elem.style.left = Math.random() * 90 + 'vw';
+  elem.style.animationDuration = (6 + Math.random() * 5) + 's';
+  elem.style.fontSize = (20 + Math.random() * 14) + 'px';
+  elem.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+  container.appendChild(elem);
+}
+</script>
+
+</body>
+</html>
+

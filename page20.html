@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 20 – The Last Page</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page20">
+
+<div class="container">
+
+<span class="sticker">Page 20</span>
+<div class="float-container"></div>
+
+
+<h1>The Last Page…  
+But Never The Last Feeling</h1>
+
+<p>
+This may be the last page of this little book,  
+but it’s not the last thing I feel for you.  
+
+There’s more love in me  
+than I could ever fit into words.  
+
+Thank you for being a part of my life,  
+for being soft,  
+for being real,  
+for being you.  
+
+No matter how many pages I write,  
+you will always be more than the words.  
+</p>
+
+<div class="nav">
+<a class="button" href="page19.html">← Back</a>
+<span></span>
+</div>
+
+</div>
+
+<script>
+const container=document.querySelector('.float-container');
+const symbols=['❤️','🌸','💖','🌺','💐'];
+for(let i=0;i<15;i++){
+  const e=document.createElement('div');
+  e.classList.add('symbol');
+  e.style.left=Math.random()*90+'vw';
+  e.style.animationDuration=(6+Math.random()*5)+'s';
+  e.style.fontSize=(20+Math.random()*14)+'px';
+  e.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  container.appendChild(e);
+}
+</script>
+
+</body>
+</html>
+
+

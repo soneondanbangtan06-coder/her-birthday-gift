@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 13 – Why You're Special</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page13">
+
+<div class="container">
+
+<span class="sticker">Page 13</span>
+<div class="float-container"></div>
+
+
+<h1>Why You’re Special</h1>
+
+<p>
+You’re special because of your heart —  
+the way it feels, the way it cares.  
+
+You’re special because you love quietly,  
+gently, beautifully.  
+
+You’re special because you make people feel safe.  
+
+You’re special because your softness is rare,  
+your strength is silent,  
+and your presence changes everything.  
+
+You’re special  
+simply because you’re you —  
+and no one else could ever replace that.  
+</p>
+
+<div class="nav">
+<a class="button" href="page12.html">← Back</a>
+<a class="button" href="page14.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+const container = document.querySelector('.float-container');
+const symbols = ['❤️','💖','🌸','🌺','💐'];
+for(let i=0;i<15;i++){
+  const e=document.createElement('div');
+  e.classList.add('symbol');
+  e.style.left=Math.random()*90+'vw';
+  e.style.animationDuration=(6+Math.random()*5)+'s';
+  e.style.fontSize=(20+Math.random()*14)+'px';
+  e.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  container.appendChild(e);
+}
+</script>
+
+</body>
+</html>

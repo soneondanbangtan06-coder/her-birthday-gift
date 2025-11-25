@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 7 – Little Things I Notice</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page7">
+
+<div class="container">
+
+<span class="sticker">Page 7</span>
+<div class="float-container"></div>
+
+<h1>Little Things About You I Notice</h1>
+
+<p>
+• The way you smile quietly before a big laugh.  
+• The way you fix your hair when you're shy.  
+• The way your voice softens when you care.  
+• The way you get lost in your thoughts.  
+• The way you pick your words when you're emotional.  
+• The way you look away when you're holding back feelings.  
+• The way your presence settles my chaos.  
+• The way you brighten things without trying.  
+</p>
+
+<div class="nav">
+<a class="button" href="page6.html">← Back</a>
+<a class="button" href="page8.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+const container = document.querySelector('.float-container');
+const symbols = ['❤️', '🌸', '💖', '🌺', '💐'];
+for (let i = 0; i < 15; i++) {
+  const elem = document.createElement('div');
+  elem.classList.add('symbol');
+  elem.style.left = Math.random() * 90 + 'vw';
+  elem.style.animationDuration = (6 + Math.random() * 5) + 's';
+  elem.style.fontSize = (20 + Math.random() * 14) + 'px';
+  elem.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+  container.appendChild(elem);
+}
+</script>
+
+</body>
+</html>
+

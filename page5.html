@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 5 – Photos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page5">
+
+<div class="container">
+
+<span class="sticker">Page 5</span>
+<div class="float-container"></div>
+
+<h1>Our Little Moments</h1>
+
+<p>
+These little pictures hold moments,  
+but my heart holds so much more of you.
+
+Every smile,  
+every look,  
+every tiny second with you  
+feels like something I want to keep forever.
+
+You are my favorite memory  
+and my sweetest tomorrow.
+
+Thank you for being you
+</p>
+
+<div class="nav">
+<a class="button" href="page4.html">← Back</a>
+<a class="button" href="page6.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+  const container = document.querySelector('.float-container');
+  const symbols = ['❤️', '🌸', '💖', '🌺', '💐'];
+
+  for (let i = 0; i < 15; i++) {
+    const elem = document.createElement('div');
+    elem.classList.add('symbol');
+    elem.style.left = Math.random() * 90 + 'vw';
+    elem.style.animationDuration = (6 + Math.random() * 5) + 's';
+    elem.style.fontSize = (20 + Math.random() * 14) + 'px';
+    elem.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+    container.appendChild(elem);
+  }
+</script>
+
+</body>
+</html>
+

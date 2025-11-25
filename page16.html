@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 16 – 20 Things For Your 20th Birthday</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page16">
+
+<div class="container">
+
+<span class="sticker">Page 16</span>
+<div class="float-container"></div>
+
+<h1>20 Things For Your 20th Birthday</h1>
+
+<p>
+1. You’re beautiful.  
+2. You’re gentle.  
+3. You’re strong.  
+4. You’re soft-hearted.  
+5. You’re lovable.  
+6. You’re magical.  
+7. You’re thoughtful.  
+8. You’re adorable.  
+9. You’re emotional in the best way.  
+10. You’re comforting.  
+11. You’re inspiring.  
+12. You’re patient.  
+13. You’re funny.  
+14. You’re bright.  
+15. You’re kind.  
+16. You’re unforgettable.  
+17. You’re precious.  
+18. You’re rare.  
+19. You’re someone I thank the universe for.  
+20. You’re someone I want to keep forever.  
+</p>
+
+<div class="nav">
+<a class="button" href="page15.html">← Back</a>
+<a class="button" href="page17.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+const container=document.querySelector('.float-container');
+const symbols=['❤️','🌸','💖','🌺','💐'];
+for(let i=0;i<15;i++){
+  const e=document.createElement('div');
+  e.classList.add('symbol');
+  e.style.left=Math.random()*90+'vw';
+  e.style.animationDuration=(6+Math.random()*5)+'s';
+  e.style.fontSize=(20+Math.random()*14)+'px';
+  e.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  container.appendChild(e);
+}
+</script>
+
+</body>
+</html>
+

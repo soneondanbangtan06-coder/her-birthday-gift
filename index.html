@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Open Me ❤️</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page0">
+
+<div class="float-container"></div>
+
+<div class="container cover">
+
+<h1 class="fade-in">For You… 💕</h1>
+
+
+<div id="typing-wrapper">
+  <span id="typewriter"></span>
+  <span id="cursor">|</span>
+</div>
+
+
+
+<script>
+const text = `A small little book I made…\nwith a lot of love…\nfor your 20th birthday.`;
+let index = 0;
+
+function typeWriter() {
+  if (index <= text.length) {
+    document.getElementById("typewriter").innerHTML = text.slice(0, index);
+    index++;
+    setTimeout(typeWriter, 45);
+  }
+}
+
+setTimeout(typeWriter, 800);
+</script>
+
+
+
+<a href="page1.html" class="big-open-btn glow">Open Me ❤️</a>
+
+</div>
+
+<script>
+const container = document.querySelector('.float-container');
+const symbols = ['❤️','💖','💗','💕','✨'];
+for(let i=0;i<18;i++){
+  const e=document.createElement('div');
+  e.classList.add('symbol');
+  e.style.left=Math.random()*90+'vw';
+  e.style.animationDuration=(7+Math.random()*6)+'s';
+  e.style.fontSize=(22+Math.random()*15)+'px';
+  e.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  container.appendChild(e);
+}
+</script>
+
+</body>
+</html>

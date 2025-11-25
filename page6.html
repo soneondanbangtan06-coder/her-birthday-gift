@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 6 – Reasons I Love You</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page6">
+
+<div class="container">
+
+<span class="sticker">Page 6</span>
+<div class="float-container"></div>
+
+<h1>Reasons I Love You</h1>
+
+<p>
+1. The way your eyes soften when you talk about something you love.  
+2. The way your voice changes when you're excited.  
+3. The patience you don't even realise you have.  
+4. The comfort your presence brings me.  
+5. How you make even ordinary days feel warm.  
+6. The way you try, even on tiring days.  
+7. The softness you hide from the world.  
+8. Your mind, your heart, your chaos, your calm — all of it.  
+</p>
+
+<div class="nav">
+<a class="button" href="page5.html">← Back</a>
+<a class="button" href="page7.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+const container = document.querySelector('.float-container');
+const symbols = ['❤️', '🌸', '💖', '🌺', '💐'];
+for (let i = 0; i < 15; i++) {
+  const elem = document.createElement('div');
+  elem.classList.add('symbol');
+  elem.style.left = Math.random() * 90 + 'vw';
+  elem.style.animationDuration = (6 + Math.random() * 5) + 's';
+  elem.style.fontSize = (20 + Math.random() * 14) + 'px';
+  elem.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+  container.appendChild(elem);
+}
+</script>
+
+</body>
+</html>
+

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 12 – Things I'd Tell You</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page12">
+
+<div class="container">
+
+<span class="sticker">Page 12</span>
+<div class="float-container"></div>
+
+
+<h1>If I Could Look Into Your Eyes, I’d Tell You…</h1>
+
+<p>
+…that you matter more than you realise.  
+…that I’m grateful for you every single day.  
+…that you deserve softness, peace, love.  
+…that your presence calms storms I didn’t know how to quiet.  
+…that you’re someone worth holding onto.  
+…that you’re more special than you think.  
+…that I want you in my tomorrows.  
+</p>
+
+<div class="nav">
+<a class="button" href="page11.html">← Back</a>
+<a class="button" href="page13.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+const container = document.querySelector('.float-container');
+const symbols = ['❤️','💖','🌸','🌺','💐'];
+for(let i=0;i<15;i++){
+  const e=document.createElement('div');
+  e.classList.add('symbol');
+  e.style.left=Math.random()*90+'vw';
+  e.style.animationDuration=(6+Math.random()*5)+'s';
+  e.style.fontSize=(20+Math.random()*14)+'px';
+  e.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  container.appendChild(e);
+}
+</script>
+
+</body>
+</html>
+

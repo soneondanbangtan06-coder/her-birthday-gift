@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 19 – If I Could Hug You</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page19">
+
+<div class="container">
+
+<span class="sticker">Page 19</span>
+<div class="float-container"></div>
+
+<h1>If I Could Hug You Right Now…</h1>
+
+<p>
+…I’d hold you the way you deserve —  
+gently, warmly, softly —  
+like you’re something precious.  
+
+I’d hold you long enough  
+for all the tiredness to melt away,  
+for your heart to slow down,  
+for you to feel how much you matter.  
+
+I’d hold you  
+the way love should feel —  
+safe, warm, and real.  
+</p>
+
+<div class="nav">
+<a class="button" href="page18.html">← Back</a>
+<a class="button" href="page20.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+const container=document.querySelector('.float-container');
+const symbols=['❤️','🌸','💖','🌺','💐'];
+for(let i=0;i<15;i++){
+  const e=document.createElement('div');
+  e.classList.add('symbol');
+  e.style.left=Math.random()*90+'vw';
+  e.style.animationDuration=(6+Math.random()*5)+'s';
+  e.style.fontSize=(20+Math.random()*14)+'px';
+  e.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  container.appendChild(e);
+}
+</script>
+
+</body>
+</html>

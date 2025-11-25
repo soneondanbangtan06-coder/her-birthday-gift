@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 3 – Letter</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page3">
+
+<div class="container">
+
+<span class="sticker">Page 3</span>
+<div class="float-container"></div>
+
+<h1>The Things I Never Say Out Loud</h1>
+
+<p>
+My love,  
+I know I’m not perfect — not even close.  
+I get angry, I overthink,  
+I shut down, I say the wrong things,  
+I hurt you without meaning to.
+
+I’m impatient,  
+I make mistakes,  
+I fall short in moments where I should hold you softer.
+
+But even with all my flaws,  
+my heart has never held anyone  
+the way it holds you.
+
+You have seen the messy parts of me,  
+the confused parts,  
+the childish parts —  
+and somehow, you still offer me softness.
+
+I don’t ever want to hurt you.  
+I don’t ever want you to feel unvalued.  
+You are the most beautiful part of my life.
+
+I’m learning, slowly,  
+how to love in ways you deserve.  
+And I’ll keep learning,  
+every day,  
+for you.
+</p>
+
+<div class="nav">
+<a class="button" href="page2.html">← Back</a>
+<a class="button" href="page4.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+  const container = document.querySelector('.float-container');
+  const symbols = ['❤️', '🌸', '💖', '🌺', '💐'];
+
+  for (let i = 0; i < 15; i++) {
+    const elem = document.createElement('div');
+    elem.classList.add('symbol');
+    elem.style.left = Math.random() * 90 + 'vw';
+    elem.style.animationDuration = (6 + Math.random() * 5) + 's';
+    elem.style.fontSize = (20 + Math.random() * 14) + 'px';
+    elem.textContent = symbols[Math.floor(Math.random() * symbols.length)];
+    container.appendChild(elem);
+  }
+</script>
+
+</body>
+</html>
+

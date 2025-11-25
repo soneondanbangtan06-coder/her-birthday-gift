@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Page 14 – How You Changed My Life</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body class="page14">
+
+<div class="container">
+
+<span class="sticker">Page 14</span>
+<div class="float-container"></div>
+
+
+<h1>How You Changed My Life</h1>
+
+<p>
+Before you, I didn’t know love could feel calm.  
+I didn’t know someone could bring peace  
+just by existing.  
+
+You made my world softer.  
+You made my days brighter.  
+You made my heart feel understood.  
+
+You changed the way I see myself,  
+the way I see love,  
+the way I see the future.  
+
+You didn’t just enter my life —  
+you made it better.  
+</p>
+
+<div class="nav">
+<a class="button" href="page13.html">← Back</a>
+<a class="button" href="page15.html">Next →</a>
+</div>
+
+</div>
+
+<script>
+const container = document.querySelector('.float-container');
+const symbols = ['❤️','💖','🌸','🌺','💐'];
+for(let i=0;i<15;i++){
+  const e=document.createElement('div');
+  e.classList.add('symbol');
+  e.style.left=Math.random()*90+'vw';
+  e.style.animationDuration=(6+Math.random()*5)+'s';
+  e.style.fontSize=(20+Math.random()*14)+'px';
+  e.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  container.appendChild(e);
+}
+</script>
+
+</body>
+</html>
+
